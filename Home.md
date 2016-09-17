@@ -2,7 +2,7 @@ Welcome to the After Effects - Framerate Changer wiki!
 
 #Installation
 
-To install this script, just copy the file NKM_FrameRate Changer v1.1.jsx file into your After Effects ````Scripts directory.
+To install this script, just copy the file NKM_FrameRate Changer v1.1.jsx file into your After Effects Scripts directory.
 
 ###Windows:
 1. Copy the script (NKM_FrameRate Changer v1.1.jsx)
